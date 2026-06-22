@@ -1,0 +1,19 @@
+{
+  "programs": [
+    {
+      "id": "example_program",
+      "name": "Example Program",
+      "version": "1.0.0",
+      "description": "ตัวอย่างโปรแกรม",
+      "size_mb": 10,
+      "category": "Utilities",
+      "icon": "",
+      "download_url": "https://example.com/program.exe"
+    }
+  ],
+  "valid_keys": [
+    "DDOT-DEMO-2026",
+    "ADMIN-MASTER-KEY",
+    "DDOT-TEST-USER-001"
+  ]
+}
